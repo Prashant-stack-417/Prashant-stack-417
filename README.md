@@ -22,7 +22,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&text=STACK&fontColor=E0202C&fontSize=26&height=60&fontAlignY=55" alt="Tech stack" />
+  <img src="assets/heading-stack.svg" alt="Tech stack" />
   <p>
     <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=E0202C" alt="Python" />
     <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=E0202C" alt="JavaScript" />
@@ -66,7 +66,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&text=FEATURED&fontColor=E0202C&fontSize=26&height=60&fontAlignY=55" alt="Featured projects" />
+  <img src="assets/heading-featured.svg" alt="Featured projects" />
 </div>
 
 | Project | Description |
@@ -79,12 +79,12 @@
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&text=ACTIVITY&fontColor=E0202C&fontSize=26&height=60&fontAlignY=55" alt="Activity" />
+  <img src="assets/heading-activity.svg" alt="Activity" />
   <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=Prashant-stack-417&show_icons=true&bg_color=0D1117&title_color=E0202C&icon_color=E0202C&text_color=C9D1D9&border_color=30363D" alt="GitHub stats" height="165" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prashant-stack-417&layout=compact&langs_count=8&bg_color=0D1117&title_color=E0202C&icon_color=E0202C&text_color=C9D1D9&border_color=30363D" alt="Top languages" height="165" />
+    <img src="assets/github-stats.svg" alt="GitHub stats" height="165" />
+    <img src="assets/top-languages.svg" alt="Top languages" height="165" />
   </p>
-  <p><img src="https://streak-stats.demolab.com?user=Prashant-stack-417&background=0D1117&border=30363D&stroke=30363D&ring=E0202C&fire=E0202C&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=E0202C&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" /></p>
+  <p><img src="assets/streak-stats.svg" alt="GitHub streak" /></p>
 
   <br/>
   <picture>
