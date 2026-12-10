@@ -13,7 +13,7 @@
 <div align="center">
   <table border="0" cellspacing="0" cellpadding="0">
     <tr>
-      <td align="center" valign="middle" width="300"><img src="assets/itachi.gif" alt="Itachi animation" width="300" /></td>
+      <td align="center" valign="middle" width="300"><img src="assets/1.gif" alt="Itachi animation" width="300" /></td>
       <td align="center" valign="middle"><img src="assets/neofetch.svg" alt="Prashant's terminal profile: CSE student, cybersecurity, OSINT, SIEM, software development" width="720" /></td>
     </tr>
   </table>
