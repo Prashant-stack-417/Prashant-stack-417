@@ -98,6 +98,5 @@
 
 <div align="center">
   <a href="https://github.com/Prashant-stack-417"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=E0202C" alt="GitHub" /></a>
-  <p><sub>Visual inspiration: <a href="https://github.com/GiulioSavini/GiulioSavini">GiulioSavini</a> · Itachi artwork from the supplied reference.</sub></p>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E0202C,55:5C0B12,100:0D1117&height=120&section=footer" width="100%" alt="" />
 </div>
