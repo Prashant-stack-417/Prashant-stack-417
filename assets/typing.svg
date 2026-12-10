@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="44" viewBox="0 0 720 44">
+<style>
+  .t { font: 600 18px "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; fill: #E0202C; }
+  .p { font: 600 18px "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; fill: #8B949E; }
+  .cur { animation: blink 1s steps(2,start) infinite; fill: #E0202C; }
+  @keyframes blink { to { visibility: hidden; } }
+  @keyframes show0 { 0% { visibility: visible; } 0.00% { visibility: visible; } 20.00% { visibility: hidden; } 100% { visibility: hidden; } }
+  @keyframes type0 { 0%,0.00% { width: 0; } 10.00%,100% { width: 335px; } }
+  @keyframes show1 { 0% { visibility: hidden; } 20.00% { visibility: visible; } 40.00% { visibility: hidden; } 100% { visibility: hidden; } }
+  @keyframes type1 { 0%,20.00% { width: 0; } 30.00%,100% { width: 389px; } }
+  @keyframes show2 { 0% { visibility: hidden; } 40.00% { visibility: visible; } 60.00% { visibility: hidden; } 100% { visibility: hidden; } }
+  @keyframes type2 { 0%,40.00% { width: 0; } 50.00%,100% { width: 356px; } }
+  @keyframes show3 { 0% { visibility: hidden; } 60.00% { visibility: visible; } 80.00% { visibility: hidden; } 100% { visibility: hidden; } }
+  @keyframes type3 { 0%,60.00% { width: 0; } 70.00%,100% { width: 475px; } }
+  @keyframes show4 { 0% { visibility: hidden; } 80.00% { visibility: visible; } 100.00% { visibility: hidden; } 100% { visibility: hidden; } }
+  @keyframes type4 { 0%,80.00% { width: 0; } 90.00%,100% { width: 346px; } }
+</style>
+<rect width="100%" height="100%" fill="none"/>
+  <g visibility="visible" style="animation: show0 16.0s steps(1,end) infinite">
+    <clipPath id="c0"><rect x="193" y="0" height="44" width="335" style="animation: type0 16.0s steps(31,end) infinite"/></clipPath>
+    <text x="360.0" y="29" text-anchor="middle" class="t" clip-path="url(#c0)">B.Tech CSE @ CHARUSAT / DEPSTAR</text>
+  </g>
+  <g visibility="hidden" style="animation: show1 16.0s steps(1,end) infinite">
+    <clipPath id="c1"><rect x="166" y="0" height="44" width="389" style="animation: type1 16.0s steps(36,end) infinite"/></clipPath>
+    <text x="360.0" y="29" text-anchor="middle" class="t" clip-path="url(#c1)">Cybersecurity &amp; Software Engineering</text>
+  </g>
+  <g visibility="hidden" style="animation: show2 16.0s steps(1,end) infinite">
+    <clipPath id="c2"><rect x="182" y="0" height="44" width="356" style="animation: type2 16.0s steps(33,end) infinite"/></clipPath>
+    <text x="360.0" y="29" text-anchor="middle" class="t" clip-path="url(#c2)">OSINT, SIEM &amp; Threat Intelligence</text>
+  </g>
+  <g visibility="hidden" style="animation: show3 16.0s steps(1,end) infinite">
+    <clipPath id="c3"><rect x="122" y="0" height="44" width="475" style="animation: type3 16.0s steps(44,end) infinite"/></clipPath>
+    <text x="360.0" y="29" text-anchor="middle" class="t" clip-path="url(#c3)">Full-Stack Development &amp; Security Automation</text>
+  </g>
+  <g visibility="hidden" style="animation: show4 16.0s steps(1,end) infinite">
+    <clipPath id="c4"><rect x="187" y="0" height="44" width="346" style="animation: type4 16.0s steps(32,end) infinite"/></clipPath>
+    <text x="360.0" y="29" text-anchor="middle" class="t" clip-path="url(#c4)">Open to Internship Opportunities</text>
+  </g>
+<text x="680" y="29" class="cur">▌</text>
+</svg>
