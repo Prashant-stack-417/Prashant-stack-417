@@ -73,7 +73,7 @@
 | :--- | :--- |
 | [Finance Banking TIP](https://github.com/Prashant-stack-417/Finance-Banking-TIP) | Flask-based threat intelligence, OSINT ingestion, MongoDB, ELK and automated firewall enforcement. |
 | [CropGuard-AI](https://github.com/Prashant-stack-417/CropGuard-AI) | Python-based project. |
-| MeetingMind | TypeScript / JavaScript project. |
+| [MeetingMind](https://github.com/rudrabhavsar7/MeetingMind)  | TypeScript / JavaScript project. |
 | [ZeroWasteBite](https://github.com/Prashant-stack-417/ZeroWasteBite) | TypeScript / JavaScript project (fork). |
 
 <br/>
